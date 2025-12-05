@@ -1,0 +1,6 @@
+torch
+transformers==4.36
+faiss-cpu
+scipy
+pickle-mixin
+sentence-transformers
